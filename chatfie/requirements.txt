@@ -76,7 +76,7 @@ mtcnn==1.0.0
 murmurhash==1.0.12
 namex==0.0.8
 networkx==3.4.2
-nltk==3.9.1
+nltk==3.10.4
 numpy==1.24.3
 oauthlib==3.2.2
 openai==1.75.0
