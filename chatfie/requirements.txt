@@ -86,7 +86,7 @@ opt_einsum==3.4.0
 optree==0.14.0
 packaging==24.2
 pandas==2.2.3
-pillow==11.1.0
+pillow==13.0.0
 preshed==3.0.9
 protobuf==4.25.6
 pyasn1==0.6.1
